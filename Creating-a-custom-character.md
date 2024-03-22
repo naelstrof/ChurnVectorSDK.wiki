@@ -7,23 +7,16 @@ Custom characters get added to the game by replacing existing characters, or by 
 This guide assumes you have run through the [new project guide](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-new-modding-project) and have a working example scene, this guide does not include adding the parts necessary to make a predator (player or NPC) character.
 You can find how to do that on its own in another guide but this guide will be a required step to reach that point.
 
-# Part 0 - Quick notes
+# Part 0 - A note about clothes
 
-Before we start I want to make note that all characters in churn vector have a layer of clothing which can be 'stripped' from them through a few means ingame, if your character has clothes
-that you want to be able to strip off like this, you will need to export them from blender as two separate meshes. One with the clothes and one without them.
-This won't alter any of the steps you take other than telling the game "this character has clothes".
+Before we start I want to make note that all characters in churn vector have a layer of clothing which can be 'stripped' from them through a few means ingame, if your character has clothes that you want to be able to strip off you will need to export them from blender as **two** separate meshes within the same .fbx file. One with the clothes and one without them, both at the same point in the file so that they overlap eachother and both as a single object respectively.
 
-If your model has no clothes or only clothes and no naked variant then you can simply not define the clothing values that we will do later in this guide and it will simply keep the model as is instead of trying to swap between a clothed and naked version.
-
-# Part 1 - Importing the character
-
-In order to work properly, your character will need to be a single mesh renderer per clothed/naked variant, this means before exporting you need to join everything on your character so that when you select it in your editor of choice they are considered one object. 
-If you have a clothed and naked variant these should be independent from eachother but contain everything for each state in them.
-
-So for example, if I have a clothed kobold and a naked kobold, the clothed kobold needs the clothes and the body mesh as one object and then the naked kobold needs just the body, so i will have two bodies that are separate from one another and one of them will also have clothes as part of the object.
+So for example, if I have a clothed kobold and a naked kobold, the clothed kobold needs the clothes and the body mesh as one object (as in, joined) and then the naked kobold needs just the body, so i will have two bodies that are separate from one another and one of them will also have clothes as part of the object.
 Similarly if I only have a naked kobold, then I just need the body.
 
-> When exporting your model make sure you export the two (or one) bodies and the armature together. This means if you have a character thats going to be stripped naked ingame you are exporting both of the meshes at the same time as a single .fbx
+If your model has no clothes or only clothes and no naked variant then you can simply not define the clothing values that we will do later in this guide and it will keep the model as is instead of trying to swap between a clothed and naked version.
+
+# Part 1 - Importing the character
 
 Export your character as a .fbx from your model editor of choice and bring it in to the unity project (drag and drop it into your project window)
 Likewise, drag any textures, normal and mask maps into the project (Make sure to set any normal maps as type "Normal Map" in the inspector for that file once in unity!)
