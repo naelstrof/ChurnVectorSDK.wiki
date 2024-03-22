@@ -4,7 +4,7 @@ Custom characters get added to the game by replacing existing characters, or by 
 
 # Adding a new character
 
-This guide assumes you have run through the [new project guide](https://github.com/naelstrof/ChurnVectorSDK/wiki/New-Modding-Project) and have a working example scene, this guide does not include adding the parts necessary to make a predator (player or NPC) character.
+This guide assumes you have run through the [new project guide](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-new-modding-project) and have a working example scene, this guide does not include adding the parts necessary to make a predator (player or NPC) character.
 You can find how to do that on its own in another guide but this guide will be a required step to reach that point.
 
 # Part 0 - Quick notes
