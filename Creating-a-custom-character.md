@@ -72,12 +72,15 @@ In order to make the process of setting up your character easier, lets reference
 Navigate your project window to `Packages/Churn Vector SDK/BuildIn/Characters/Gruff` and drag the gruff prefab (the one with the solid blue box before its name, not the one with the zipper on it!) into the scene.
 This is only temporary but this will allow you to check how Gruff is set up without having to repeatedly change the prefab you are viewing!
 
-Note that even though the Gruff prefab will appear underneath the root element of your prefab, they have the same structure as you will and if you click on the arrow to drop them down you will see they also have a root element containing the actual character element underneath it.
+> You can also use any other character or even the example mod "PlayerWithAHatMod" that comes with the modding example project!
+
+Note that even though the Gruff prefab will appear underneath the root element of your prefab, they have the same structure as you will and if you click on the arrow to drop them down you will see they also have a root element containing the actual character element underneath it as well.
 
 ### Root component setup
 
-Click on the Gruff prefab in the Hierarchy and look at the Inspector window, you will notice this character has a Civilian script component and a Decalable Collider component.
-Click back onto your new characters prefab (the root element in the Hierarchy) and click "Add Component" then search for those two components and add them.
+Click on the Gruff prefab in the Hierarchy and look at the Inspector window, you will notice this character has a Civilian script component,a Decalable Collider component and, depending on who you are using as the example, a Penetrator Jiggle Deform.
+
+For now we will only be using the Decalable Collider and Civilian scripts so click back onto your new characters prefab (the root element in the Hierarchy) and click "Add Component", then search for those two components and add them.
 
 > In the following list you will be asked to select elements from a few search menus, sometimes the elements in the search window will be hidden by default, if that happens there will be a crossed out eye icon in the selection windows menu that you can click on to disable hiding.
 
@@ -85,12 +88,12 @@ To configure the Civilian script:
 1) Volume Solid is how large they should make the players "assets" when first consumed - The default of 8 is a good value for very large characters where someone small like Gruff is good at around 4.
 2) Volume Churned is the same as above but once churned, this should usually be about 1/4 of the solid value but its up to you if you want to follow that or not.
 3) The Dialogue theme - Click on the rightmost circle to open the selection menu and pick a Dialogue theme for their speech lines (you could add a custom one if you want but thats for another time!)
-4) Balls - don't touch this section just yet, this is for setting up the characters naughty bits that we aren't using in this guide
+4) Vore Container- don't touch this section just yet, this is for setting up the characters naughty bits that we aren't using in this guide!
 5) Head Sprite - this is the icon that appears on the players HUD after ingesting a character and what shows up on their condom. If you don't have any art of your character and don't want to draw some yourself, just take a screenshot in blender and use that! (If you want to do that later just pick an existing one for now)
-6) Speed is the rate at which a character moves. Generally its a good idea to keep this under the players base move speed (2.8) so that they can catch up to your character while undetected
-7) Animation Group - this is a group setting used by some animation stations to play different animations depending on the characters animation group. This is currently a work in progress but  we use "Tall" to play some special animations for the giraffe right now!
-For now you will probably want to not touch this unless your character fits one of the pre-defined groups here.
-8) Taser output - Again this is probably not for now, just ignore this value
+6) Speed is the rate at which a character moves. Generally its a good idea to keep this under the players base move speed (2.8) so that they can catch up to your new character while undetected
+7) Animation Group - this is a group setting used by some animation stations to play different animations depending on the characters animation group. This is currently a work in progress and will be expanded on in the future but for now just leave it empty.
+8) Vore Machine - This is what enables the character to vore other NPC's in the world, again just leave this undefined for now.
+8) Taser output - This is used by the cops to zap you, leave this undefined for now.
 
 To configure the Decalable Collider
 1) Open the renderers list and click the + icon (click it twice if you have a clothed variant)
@@ -110,7 +113,7 @@ So to start with, lets go back to your new character and instead of the root ele
 
 We will now fill out a bunch of values, don't worry if you don't know exactly what all of these do as I'm going to skip over a bunch of them that are not relevant right now.
 
-1)  Xray Body renderers - drop this down and click the + and then either drag the body mesh from the Hierarchy (specifically the naked body mesh) to this new element or hit the circle and pick it from the list.
+1) Xray Body renderers - drop this down and click the + and then either drag the body mesh from the Hierarchy (specifically the naked body mesh) to this new element or hit the circle and pick it from the list.
 2) If you have a clothed variant, set the Cloth Rip Pack to "ClothRip"
 3) // Cloth Rip Asset to "ClothRip"
 4) // Cloth Texture to the texture you used for your characters clothes (if they are atlased to the body just pick it anyway, its not terribly visible)
