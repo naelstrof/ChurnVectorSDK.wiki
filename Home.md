@@ -1,5 +1,12 @@
-Welcome to the ChurnVectorSDK wiki!
+# Welcome to the ChurnVectorSDK Wiki!
 
 Here you can learn how to create a new modding project, create modded characters, and create modded maps.
 
 The wiki is in pretty rough shape at the moment, consider contributing!
+
+***
+## Overview
+If you are new to modding ChurnVector then read the following articles in the order they appear, any page is likely to have pre-requisite knowledge that a prior article explains.
+
+1. [Creating a new project](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-new-modding-project)
+2. [Importing a custom character (basic)](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-custom-character)
