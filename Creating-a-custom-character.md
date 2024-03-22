@@ -66,7 +66,7 @@ In order to make your new character able to be spawned from one of these loaders
 
 To start with, open the prefab you made via the Project window and in the Heirachy panel you should see the prefab itself and then underneath it, your character.
 
-![Churn Vector SDK Image](Images/NewCharacter1.png)
+![NewCharacter1](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/c1e97455-2aab-461a-93ef-7b9da60ab360)
 
 In order to make the process of setting up your character easier, lets reference an existing one in the SDK!
 Navigate your project window to `Packages/Churn Vector SDK/BuildIn/Characters/Gruff` and drag the gruff prefab (the one with the solid blue box before its name, not the one with the zipper on it!) into the scene.
