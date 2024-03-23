@@ -24,5 +24,3 @@ All in all your mod profile should look something like this
 
 To test this mod yourself, hit the Build Locally button. This will take some time and run through a lot of automatic processes but at the end of it all your will have a folder opened that contains your mod.
 This mod will automatically be placed in the games mod directory so all you need to do is launch the game normally to see the results.
-
-When its time to upload to steam, just hit the Upload to Steam button and you are good to go!
