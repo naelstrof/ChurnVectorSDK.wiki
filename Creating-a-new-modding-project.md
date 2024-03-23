@@ -8,6 +8,10 @@ Anytime you need to update the SDK, simply use github desktop to pull the change
 
 ## Opening the modding project
 
+Before trying to open the project, you'll first need to install a git executable. You can do so from commandline by inserting `winget install Git.Git` into a CMD.
+
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/1131571/32155605-d4eb-4408-a061-c61e22e41740)
+
 Then, install [Unity Hub](https://unity.com/unity-hub), and use it to open the project folder. It should automatically install the correct version of unity for you.
 
 ## Making sure you can build mods properly.
