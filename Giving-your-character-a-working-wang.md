@@ -1,0 +1,69 @@
+# This document is a work in progress and may not be correct nor finished!
+
+This article contains information on how to add a cock to your imported character that is capable of voring targets like the player does.
+Importing your own character is a pre-requisite to this and should be done first.
+
+This guide assumes you already have a penis+balls model that is fully rigged, if this is not the case then you will want to start with some youtube guides on how to model and rig in blender.
+
+If your characters genitals are part of the characters mesh and not separate then you will need to split them off as Churn Vector uses shaders to deform certain elements of this body part that may break your model in engine if they are not separate.
+
+## Prepping your tools
+
+Before we can do any fun stuff the right tools are needed for this job.
+
+* [Blender version 3.6 LTS](https://www.blender.org/download/releases/3-6/)
+* [Vertex Color Master](https://github.com/andyp123/blender_vertex_color_master)
+
+Check VCM's installation section to see how to get this working in blender and make sure you only use Blender 3.6, VCM does not support 4.0
+
+## Preparing your characters cock for churn vector
+
+In order to keep images SFW I will be providing images by using this plunger as a stand in for the real thing.
+
+![Plunger1](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/bf30e9c0-525b-4ca1-9fb0-001250b0bf40)
+
+To get our mighty tool working in Churn Vector the first thing we need to do is give it some shape keys that represent a few states.
+1. TipOpen- A shape key that opens the tip a small amount
+2. TipOpenMore - A shape key that opens the tip a large amount
+3. Cum0 to Cum4 - Shapes that increase the size of a portion of the shaft, with each moving further along it until cum4 being the top open
+4. Soft1 - TODO
+5. Soft2 - TODO
+
+Now we need to give the tool some vertex colors that will be used by Churn Vector for the deformation during and after vore.
+To start with make the following Vertex Groups - Deform.R Deform.L and BulgeDeform.G
+
+![VertexGroups](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/b46ae948-7c59-40a9-8c84-c5ac5a86fe5d)
+
+TODO: Verify these
+Deform.R represents how your shaft deforms during vore and how your balls expand after.
+BulgeDeform.G represents how your shaft deforms while cumming 
+Deform.L I have no idea what this does just make it the same as Deform.R until I remember
+
+Now enter weight paint mode on your tool and give it some color as described above. Here is an example of what this might look like.
+
+![bulgedeform](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/9b3584d9-553e-499d-b548-674388561e3b)
+
+With these painted now we can enter Vertex Paint mode and use the plugin we installed eariler, Vertex Color Master.
+You can find this in the right menu of lender by pressing N and finding the VCM tab.
+
+Firstly paint the entire object full blue by clicking on the color section (which should be white by default), switching it to RGB and putting only blue at 100% and the rest at zero.
+Now click Fill With Color.
+
+Next look at the section in that same menu called "Data Transfer". 
+In this section use SRC to select Deform.R and change the DST section to Attribute and the letter R. Click "Weights to DST"
+Now do the same for the BulgeDeform but this time select G for the channel instead of R
+
+If you did this correctly you should see something that looks roughly like this
+
+![Plunger3](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/9520e565-c1f7-42b7-9188-8dd5872e56ba)
+
+If not (or if you need to alter these later), good news, just hit Fill with color again and you will paint the entire object Blue again, ready to get those weights.
+
+## Getting your tool into Unity
+TODO
+
+## Making it all work
+TODO
+
+## FAQ
+TODO
