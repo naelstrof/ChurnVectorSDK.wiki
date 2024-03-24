@@ -5,7 +5,7 @@ Importing your own character is a pre-requisite to this and should be done first
 
 This guide assumes you already have a penis+balls model that is fully rigged, if this is not the case then you will want to start with some youtube guides on how to model and rig in blender.
 
-If your characters genitals are part of the characters mesh and not separate then you will need to split them off as Churn Vector uses shaders to deform certain elements of this body part that may break your model in engine if they are not separate.
+Churn Vector uses 3 distinct shaders to work, if your character is a fully joined model (as in, the genitals is part of the same mesh as the body) or your characters genitals are one piece then you will need to duplicate the material they are assigned in blender so that while keeping the same texture and properties, the body, penis shaft and balls are independent materials.
 
 ## Prepping your tools
 
@@ -23,11 +23,15 @@ In order to keep images SFW I will be providing images by using this plunger as 
 ![Plunger1](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/bf30e9c0-525b-4ca1-9fb0-001250b0bf40)
 
 To get our mighty tool working in Churn Vector the first thing we need to do is give it some shape keys that represent a few states.
+These shapes are just an example and are by no means static, the tip open shapes are defined in a list you control opn the character, as are the flacid states. You can use the existing characters in the SDK to see how their shapes are set up later, for now lets get a basic setup working.
+
+To get a basic asset working, create the following shapes and alter the mesh to match the description:
 1. TipOpen- A shape key that opens the tip a small amount
 2. TipOpenMore - A shape key that opens the tip a large amount
 3. Cum0 to Cum4 - Shapes that increase the size of a portion of the shaft, with each moving further along it until cum4 being the top open
-4. Soft1 - TODO
-5. Soft2 - TODO
+4. Flacid - a shape where the penis is smaller and thinner (or even sheathed)
+
+### Vertex colors
 
 Now we need to give the tool some vertex colors that will be used by Churn Vector for the deformation during and after vore.
 To start with make the following Vertex Groups - Deform.Red and BulgeDeform.Green
@@ -61,6 +65,8 @@ If not (or if you need to alter these later), good news, just hit Fill with colo
 
 ## Getting your tool into Unity
 TODO
+
+Make sure to tick read/write in the import settings for your donk or the editor will freak out due to not being able to access vertices
 
 ## Making it all work
 TODO
