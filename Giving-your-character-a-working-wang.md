@@ -30,14 +30,14 @@ To get our mighty tool working in Churn Vector the first thing we need to do is 
 5. Soft2 - TODO
 
 Now we need to give the tool some vertex colors that will be used by Churn Vector for the deformation during and after vore.
-To start with make the following Vertex Groups - Deform.R Deform.L and BulgeDeform.G
+To start with make the following Vertex Groups - Deform.Red and BulgeDeform.Green
 
 ![VertexGroups](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/b46ae948-7c59-40a9-8c84-c5ac5a86fe5d)
 
-TODO: Verify these
-Deform.R represents how your shaft deforms during vore and how your balls expand after.
-BulgeDeform.G represents how your shaft deforms while cumming 
-Deform.L I have no idea what this does just make it the same as Deform.R until I remember
+Deform.Red represents how your shaft deforms during vore and how your balls expand after.
+BulgeDeform.Green represents how your shaft deforms while cumming
+
+> Fun fact, if you name your deform `BulgeDeform.R` blender will automatically assume you only want to weight paint the right side of your model
 
 Now enter weight paint mode on your tool and give it some color as described above. Here is an example of what this might look like.
 
