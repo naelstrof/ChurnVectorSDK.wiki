@@ -20,6 +20,8 @@ Finally, install the Mono build versions for all platforms using the gear on the
 
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/1131571/c690c727-eb37-48c7-a8bd-be4e14c8ef90)
 
+Once completed, open the unity project and you should find yourself in the default scene with two character loaders. If unity loaded an empty scene you can find this scene in the root of your project named "ExampleScene"
 
+Its likely you will be met with everything being pink, don't worry, just close unity and re-launch it (this happens due to some locally stored files needing to be re-generated).
 
-Then you're ready to start modding!
+Launch the project again and everything should appear textured and right then you're ready to start modding!
