@@ -45,7 +45,7 @@ BulgeDeform.Green represents how your shaft deforms while cumming
 
 Now enter weight paint mode on your tool and give it some color as described above. Here is an example of what this might look like.
 
-![bulgedeform](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/9b3584d9-553e-499d-b548-674388561e3b)
+![bulgedeform](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/be686e39-1d1a-4192-bad3-b9a6e1901a37)
 
 With these painted now we can enter Vertex Paint mode and use the plugin we installed eariler, Vertex Color Master.
 You can find this in the right menu of lender by pressing N and finding the VCM tab.
