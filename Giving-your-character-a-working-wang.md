@@ -72,4 +72,8 @@ Make sure to tick read/write in the import settings for your donk or the editor 
 TODO
 
 ## FAQ
-TODO
+
+My characters sheath is deformed or pulled away with the balls when they are full
+
+This happens if you painted around the sheath on the red channel of the vertex colors. While that seems like a good idea at first, because we use a shader for the balls to deform, anything on the balls that is painted red will also deform.
+You can fix this by making sure only the balls and shaft are painted red.
