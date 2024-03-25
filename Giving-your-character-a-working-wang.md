@@ -38,8 +38,8 @@ To start with make the following Vertex Groups - Deform.Red and BulgeDeform.Gree
 
 ![VertexGroups](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/b46ae948-7c59-40a9-8c84-c5ac5a86fe5d)
 
-Deform.Red represents how your shaft deforms during vore and how your balls expand after.
-BulgeDeform.Green represents how your shaft deforms while cumming
+Deform.Red represents what parts of the characters balls will be spherised when full and what of the shaft to control (just set the entire shaft red)
+BulgeDeform.Green represents what parts of the shaft are deformed by the vore shader (as in, it expands as a character goes in)
 
 > Fun fact, if you name your deform `BulgeDeform.R` blender will automatically assume you only want to weight paint the right side of your model
 
