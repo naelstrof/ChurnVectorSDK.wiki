@@ -12,7 +12,12 @@ Before trying to open the project, you'll first need to install a git executable
 
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/1131571/32155605-d4eb-4408-a061-c61e22e41740)
 
-Then, install [Unity Hub](https://unity.com/unity-hub), and use it to open the project folder. It should automatically install the correct version of unity for you.
+You also will need Blender, as it is used to import many of the models within Churn Vector.
+We use the Blender 3.6 LTS for its ability to use the Vertex Color Master addon.
+
+You can install it via `winget install 9PF6NVNS3F0P`, or from the [Blender website](https://www.blender.org/download/releases/3-6/). The Steam install **won't** work, as its not added to they system's PATH.
+
+Finally, install [Unity Hub](https://unity.com/unity-hub), and use it to open the project folder. It should automatically install the correct version of unity for you.
 
 ## Making sure you can build mods properly.
 
