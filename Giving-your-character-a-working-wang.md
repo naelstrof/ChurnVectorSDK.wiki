@@ -64,6 +64,8 @@ If you did this correctly you should see something that looks roughly like this
 
 If not (or if you need to alter these later), good news, just hit Fill with color again and you will paint the entire object Blue again, ready to get those weights.
 
+If you find that even with the weights similar to the above, that you are having issues, you can grab any of the models from the SDK and take the .fbx that contains their weener and open that in blender. The vertex colors should be viewable so you can get an idea of what a real one looks like.
+
 ## Getting your tool into Unity
 TODO
 
