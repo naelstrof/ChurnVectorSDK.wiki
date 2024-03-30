@@ -29,7 +29,8 @@ To get a basic asset working, create the following shapes and alter the mesh to 
 1. TipOpen- A shape key that opens the tip a small amount
 2. TipOpenMore - A shape key that opens the tip a large amount
 3. Cum0 to Cum4 - Shapes that increase the size of a portion of the shaft, with each moving further along it until cum4 being the top open
-4. Flacid - a shape where the penis is smaller and thinner (or even sheathed)
+4. Flacid - a shape where the penis is smaller and thinner
+5. Flacid2 - a shape where the penis is sheathed or fully retracted
 
 ### Vertex colors
 
