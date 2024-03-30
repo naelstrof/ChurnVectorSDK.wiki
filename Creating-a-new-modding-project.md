@@ -6,6 +6,8 @@ To start, install [Github Desktop](https://desktop.github.com/), and use it to c
 
 Anytime you need to update the SDK, simply use github desktop to pull the changes.
 
+If you are alergic to GUI's then check the bottom of this page for how to do this via the CLI.
+
 ## Opening the modding project
 
 Before trying to open the project, you'll first need to install a git executable. You can do so from commandline by inserting `winget install Git.Git` into a CMD.
@@ -30,3 +32,12 @@ Once completed, open the unity project and you should find yourself in the defau
 Its likely you will be met with everything being pink, don't worry, just close unity and re-launch it (this happens due to some locally stored files needing to be re-generated).
 
 Launch the project again and everything should appear textured and right then you're ready to start modding!
+
+## Getting this package via a terminal or git CLI
+
+In the event you don't want to use a GUI then you will need to manually set up the submodules doing this:
+
+1. `git clone https://github.com/naelstrof/ChurnVectorModdingExample.git`
+2. `cd ChurnVectorModdingExample`
+3. `git submodule init`
+4. `git submodule update`
