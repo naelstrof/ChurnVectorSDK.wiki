@@ -41,3 +41,12 @@ In the event you don't want to use a GUI then you will need to manually set up t
 2. `cd ChurnVectorModdingExample`
 3. `git submodule init`
 4. `git submodule update`
+
+## FAQ
+### When I open the example scene only a grey box displays/some things look invisible when I hit play
+
+This can happen when Unity fails to convert assets to .fbx via blender, sometimes this can happen and Unity won't inform you that this is the problem and even if you have Blender installed to the correct version, theres a chance Unity is not aware of it.
+
+To confirm this, in the project window go to `Packages/Churn Vector SDK/BuiltIn/Characters/Spawner` and take a look at the assets there.
+
+Locate the `Spawner` asset and click on it. In the Inspector panel if something has gone wrong here there will be an error banner with "Print to Console" next to it that you can use to get Unity to tell you why this failed to import in the console.
