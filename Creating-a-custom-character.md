@@ -57,7 +57,7 @@ Open the prefab by double clicking on it. Drag your imported model in from the p
 
 > If you have a naked and clothed version these will be clipping through eachother currently, go ahead and expand the Hierarchy to show your armature and meshes. Click on the naked mesh and then in your inspector window click on the tick next to the name in order to disable it. We will configure the clothing values in Part 2 to toggle between the clothed and naked version by programatically enabling and disabling meshes like this.
 
-Back out of the prefab by clicking the arrow on the Hierachy or the name of the scene in your scene window.
+Back out of the prefab by clicking the arrow on the Hierarchy or the name of the scene in your scene window.
 
 # Part 3 - Making the character prefab work with character loaders
 
@@ -133,7 +133,7 @@ As an example, lets give our characters tail some physics:
 4) Back on the component itself, under Level of Detail choose "JiggleRigSimpleLOD" - this controls how far away the physics renders for the player
 5) Make sure Interpolate is ticked
 
-With all of this done, delete the Gruff prefab we brought in earlier as you should no longer need to reference this (It will also break things if left in your prefab). Make sure you delete Gruff entirely and don't accidentally leave their root element in the Hierachy.
+With all of this done, delete the Gruff prefab we brought in earlier as you should no longer need to reference this (It will also break things if left in your prefab). Make sure you delete Gruff entirely and don't accidentally leave their root element in the Hierarchy.
 
 This should be everything you need to do so, to test everything worked, click on the character loader in the example scene (cardboard cutout looking object) that is not the player loader (just click them both until you find the one that isn't listing "player" in the inspector)
 Drag the prefab you have created into the loaders Civilian Prefab field and hit play, the game should load up and place you as the bunny in the world with your new character walking back and forth between some needs stations (which are currently too low and cause characters to be in the floor slightly).
