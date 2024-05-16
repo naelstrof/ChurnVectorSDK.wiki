@@ -30,7 +30,7 @@ Click on the Animation Type dropdown and select "Humanoid" then click Apply
 Once applied, click on Configure to enter Avatar Configuration and make sure all of the bones that your model has are set up in the correct slots
 Scroll down and under Pose select "Enforce T-pose"
 
-> Note that our game does not use the fingers or toes in any animations. If your character has these you may want to pose them in the Avatar Configuration window to be in an idle pose rather than perfectly T-posed
+> Note that our game does not use the fingers or toes in most animations. If your character has these you may want to pose them in the Avatar Configuration window to be in an idle pose rather than perfectly T-posed
 
 Once in a T-pose you will need to do some fitting, the character will likely have imported not at a zero point so, to make this simple go to the top menu, click on GameObject->3D Objects->Plane to insert a flat plane into the view.
 Select the plane and then, in the Inspector panel, scroll down to the bottom and change the Position to be 0, 0, 0
@@ -82,9 +82,16 @@ Click on the Gruff prefab in the Hierarchy and look at the Inspector window, you
 
 For now we will only be using the Decalable Collider and Civilian scripts so click back onto your new characters prefab (the root element in the Hierarchy) and click "Add Component", then search for those two components and add them.
 
+**Note: Do NOT copy the components from the other prefabs, create a new one and set it up as copying it over can break some aspects of how these work**
+
 > In the following list you will be asked to select elements from a few search menus, sometimes the elements in the search window will be hidden by default, if that happens there will be a crossed out eye icon in the selection windows menu that you can click on to disable hiding.
 
-To configure the Civilian script:
+
+### To configure the Civilian script:
+
+Firstly look at you model, you should see a second transform gizmo labeled "Nose". Place this on the top of your characters nose!
+Now setting up the script values:
+
 1) Volume Solid is how large they should make the players "assets" when first consumed - The default of 8 is a good value for very large characters where someone small like Gruff is good at around 4.
 2) Volume Churned is the same as above but once churned, this should usually be about 1/4 of the solid value but its up to you if you want to follow that or not.
 3) The Dialogue theme - Click on the rightmost circle to open the selection menu and pick a Dialogue theme for their speech lines (you could add a custom one if you want but thats for another time!)
