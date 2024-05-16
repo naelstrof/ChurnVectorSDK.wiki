@@ -94,3 +94,6 @@ You can fix this by making sure only the balls and shaft are painted red.
 **My characters penis starts errect and then goes soft instead of the other way around**
 
 In the section where you defined the blend shapes to use for the "boner" you likely have the curve going from 0 to 1, change this to go from 1 to 0
+
+**The penetrator jiggle deform component just shows a thin line instead of conforming to the shafts size**
+Next to the mesh renderer selection there is a dropdown which lets you choose which part is the shaft, this can sometimes default to the orbs instead
