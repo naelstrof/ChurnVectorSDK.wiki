@@ -22,7 +22,17 @@ In order to keep images SFW I will be providing images by using this plunger as 
 
 ![Plunger1](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/bf30e9c0-525b-4ca1-9fb0-001250b0bf40)
 
-To get our mighty tool working in Churn Vector the first thing we need to do is give it some shape keys that represent a few states.
+To get our mighty tool working in Churn Vector the first thing we need to do is ensure the skeleton is correct.
+
+Note the bone structure in this example, the shaft has a single bone for the entire thing which is then weight painted to the entire shaft. If you have a pre existing plunger that has multiple bones for the shaft you can easily convert to this by just entering blenders edit mode with the armature selected, clicking two bones and hitting Alt+M to merge two bones, do this for all of them until its just one bone and then reposition it to be correct.
+Doing it this way should join all of the weights as well to leave you with one bone thats weighted to the entire shaft.
+
+Alternatively just delete all of the extra bones and then go into weight paint mode and manually paint the whole shaft on that bone.
+
+You will also notice that the spherical portion of our tool has only two bones, both of which are in a verticle chain. This is not necessary however what is, is that we need a bone which sits in the center for the inflator to know where the center is to inflate when full.
+
+
+Now we give it some shape keys that represent a few states.
 These shapes are just an example and are by no means static, the tip open shapes are defined in a list you control opn the character, as are the flacid states. You can use the existing characters in the SDK to see how their shapes are set up later, for now lets get a basic setup working.
 
 To get a basic asset working, create the following shapes and alter the mesh to match the description:
