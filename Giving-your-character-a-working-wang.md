@@ -97,3 +97,6 @@ In the section where you defined the blend shapes to use for the "boner" you lik
 
 **The penetrator jiggle deform component just shows a thin line instead of conforming to the shafts size**
 Next to the mesh renderer selection there is a dropdown which lets you choose which part is the shaft, this can sometimes default to the orbs instead
+
+**I get a NaN error citing the dick pivot**
+I've seen this happen because a models flacid state at 0 had all of the vertices in the exact same place, try and change your curves so that you start at 0.95 instead of 1 to offset this
