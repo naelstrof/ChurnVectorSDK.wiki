@@ -20,7 +20,7 @@ If your model has no clothes or only clothes and no naked variant then you can s
 
 To start with, you will need to export your character and their armature as a .fbx. In Churn Vector we've opted to use FBX scaling units, in blender when exporting you can choose this here:
 
-![](https://github.com/naelstrof/ChurnVectorSDK/blob/main/ModdingGuides/Images/ExportTransforms.png?raw=true)
+![ExportTransforms](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/70e43fe9-d940-47ac-8154-9453db7b2eae)
 
 Export your character as a .fbx from your model editor of choice and bring it in to the unity project (drag and drop it into your project window)
 Likewise, drag any textures, normal and mask maps into the project (Make sure to set any normal maps as type "Normal Map" in the inspector for that file once in unity!)
