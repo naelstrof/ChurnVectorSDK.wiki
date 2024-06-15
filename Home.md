@@ -11,3 +11,4 @@ If you are new to modding ChurnVector then read the following articles in the or
 2. [Importing a custom character (basic)](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-custom-character)
 3. [Testing a mod locally](https://github.com/naelstrof/ChurnVectorSDK/wiki/Testing-and-uploading-your-mod)
 4. [Getting your genitals working](https://github.com/naelstrof/ChurnVectorSDK/wiki/Giving-your-character-a-working-wang)
+5. [Creating a basic map](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-new-map:-Basics)
