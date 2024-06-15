@@ -1,4 +1,4 @@
-This page assumes you've already figured out how Unity and the basic setup works via the other guides above. Even if you don't have a customer character to put in make sure you read those first as they cover many small details that might cause you problems here.
+## This page assumes you've already figured out how Unity and the basic setup works via the other guides above. Even if you don't have a custom character to put in, make sure you read those first as they cover many small details that might cause you problems here.
 
 # Basic concepts in mapping for CV
 Before you make a map its important to understand a few things about how a map is structured in Churn Vector.
@@ -18,6 +18,8 @@ For more advanced use please see the [Need Stations page](https://github.com/nae
 ### Character loaders
 There should be two of these in the example scene, both prefabs have a Character Loader script attached to them which contain the config for what kind of character we want to appear at this loader when the scene is loaded.
 
+![Loader](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/3ffcefdd-cc86-42cc-b066-82ce23ae1754)
+
 Check them both to see the differences between a player loader and an NPC loader (You should be able to leave the player loader as is for your map)
 
 The important part of these loaders are the StartingAction when the loader is spawning an NPC (these dictate behaviour) and the override groups.
@@ -33,6 +35,7 @@ The example scene includes one of these, its settings should be ok by default bu
 Churn vector uses baked indirect lighting. By default the example scene may not correctly set up the lighting data so by opening the lighting panel (Window > Panels > Lighting) you can create a new Lighting Settings Asset to describe the lighting of your scene.
 
 The following image shows the settings we use for the office map:
+
 ![LightingSettings](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/32acf9bd-6ab4-4f0e-b14b-04574255a687)
 
 With this in place you can use Tools > Churn Vector > Update Lighting to bake a new lightmap for your scene.
