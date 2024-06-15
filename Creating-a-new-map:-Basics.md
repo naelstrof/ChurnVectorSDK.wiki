@@ -1,5 +1,3 @@
-## This page assumes you've already figured out how Unity and the basic setup works via the other guides above. Even if you don't have a custom character to put in, make sure you read those first as they cover many small details that might cause you problems here.
-
 # Basic concepts in mapping for CV
 Before you make a map its important to understand a few things about how a map is structured in Churn Vector.
 To start with lets use the example scene as it already has the basic elements of a working map included in it.
