@@ -36,7 +36,10 @@ The following image shows the settings we use for the office map:
 
 ![LightingSettings](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/32acf9bd-6ab4-4f0e-b14b-04574255a687)
 
-With this in place you can use Tools > Churn Vector > Update Lighting to bake a new lightmap for your scene.
+With this in place you can use Tools > Churn Vector > Update Lighting to bake a new lightmap for your scene. If you find this is taking too long consider lowering some of these values such as the lightmap resolution or samples.
+Baking high quality lighting can take a long time so its best to ensure everything is working with basic settings before increasing them to the above image.
+
+Lighting in itself is a large topic, to get your map looking like the base CV maps please see this extended page [HERE](https://github.com/naelstrof/ChurnVectorSDK/wiki/Lighting-and-Fog)
 
 # Localisation
 
