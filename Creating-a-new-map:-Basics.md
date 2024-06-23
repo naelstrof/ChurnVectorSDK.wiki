@@ -2,7 +2,7 @@
 Before you make a map its important to understand a few things about how a map is structured in Churn Vector.
 To start with lets use the example scene as it already has the basic elements of a working map included in it.
 
-### Need stations
+## Need stations
 
 "Need station" is a script component that we use to denote anything that can be interacted with by either the player or an NPC.
 A simple example of this being used is the "Button Station" prefab in the example map.
@@ -13,7 +13,7 @@ Secondly by setting Valid Groups, this will allow NPC's in those groups to use t
 
 For more advanced use please see the [Need Stations page](https://github.com/naelstrof/ChurnVectorSDK/wiki/Needs-stations-(script))
 
-### Character loaders
+## Character loaders
 There should be two of these in the example scene, both prefabs have a Character Loader script attached to them which contain the config for what kind of character we want to appear at this loader when the scene is loaded.
 
 ![Loader](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/3ffcefdd-cc86-42cc-b066-82ce23ae1754)
@@ -26,14 +26,14 @@ The "OverrideGroups" list is used to tell a character what group they belong to 
 
 The "Override Use By Groups" is a group list that will make this NPC a valid target for a predator NPC to consume who is in a group listed here.
 
-###  Lighting + Sky and Fog Volume
+##  Lighting + Sky and Fog Volume
 
 Lighting in itself is a large topic, to get your map looking like the base CV maps please see this extended page [HERE](https://github.com/naelstrof/ChurnVectorSDK/wiki/Lighting-and-Fog)
 
-# Localisation
+## Localisation
 
 How to do locals here
 
-# Uploading your mod map
+## Uploading your mod map
 
 The mod profile, mod category (using the default one can cause clashes in order) and level definition details here
