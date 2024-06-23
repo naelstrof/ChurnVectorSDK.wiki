@@ -68,6 +68,12 @@ A good rule of thumb here is to use as few of these as possible without overlapp
 For outdoor scenes you will likely want a sun, the default one provided by unity works fine but if you find its too bright lower the intensity OR modify the exposure settings in the Sky and Fog Volume.
 A value of 20 is a good intensity for a sun.
 
+### Actually baking the lighting
+
+**Tools > Churn Vector > Update Lighting** to bake a new lightmap for your scene. If you find this is taking too long consider lowering some of the lighting settings you set above such as the lightmap resolution or samples.
+
+Baking high quality lighting can take a long time so its best to ensure everything is working with basic settings before increasing them.
+
 # FAQ
 
 ### My scene has a fog volume but nothing I do makes it visible
