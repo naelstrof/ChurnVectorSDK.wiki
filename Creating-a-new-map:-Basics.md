@@ -26,18 +26,7 @@ The "OverrideGroups" list is used to tell a character what group they belong to 
 
 The "Override Use By Groups" is a group list that will make this NPC a valid target for a predator NPC to consume who is in a group listed here.
 
-### Sky and Fog Volume
-The example scene includes one of these, its settings should be ok by default but this is what controls the HDRP fog we use.
-
-###  Lighting
-Churn vector uses baked indirect lighting. By default the example scene may not correctly set up the lighting data so by opening the lighting panel (Window > Panels > Lighting) you can create a new Lighting Settings Asset to describe the lighting of your scene.
-
-The following image shows the settings we use for the office map:
-
-![LightingSettings](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/32acf9bd-6ab4-4f0e-b14b-04574255a687)
-
-With this in place you can use Tools > Churn Vector > Update Lighting to bake a new lightmap for your scene. If you find this is taking too long consider lowering some of these values such as the lightmap resolution or samples.
-Baking high quality lighting can take a long time so its best to ensure everything is working with basic settings before increasing them to the above image.
+###  Lighting + Sky and Fog Volume
 
 Lighting in itself is a large topic, to get your map looking like the base CV maps please see this extended page [HERE](https://github.com/naelstrof/ChurnVectorSDK/wiki/Lighting-and-Fog)
 
