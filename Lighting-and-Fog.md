@@ -1,1 +1,80 @@
 # Configuring Lighting and Fog for scenes
+
+Churn vector uses HDRP and Baked Indirect lighting to light its scenes. Note that the following guide is fairly basic in comparison to just how much you can do with HDRP and guides on youtube and such from other Unity develops are entirely applicable here if you prefer those.
+
+
+The lighting setup we use generally includes:
+1. An overall scene lighting settings asset
+2. A global volume with a listener script (this is used for user settings like motion blur)
+3. A Sky and Fog Volume which controls fog and lighting conditions
+4. Light probes
+5. Reflection probes
+6. A sun if the scene is outdoors
+
+Running through these in order:
+
+### Scene Lighting settings
+
+The scene lighting settings can be found in the rightmost pane under "Lighting". If this is not visible go to window > panels > lighting to add it.
+For the final bake your settings will be dependent on the size and style of map. As an examplem these are the values used for the Office map.
+
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/66ad3026-95c9-4875-9411-e79d51c84c62)
+
+For the purposes of developing a new map you will likely want to lower these values to something fast to bake like this:
+
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/b5491e8e-f5ba-4bbc-8cef-366311c3e3cb)
+
+The results will not look great but you can confirm everything is working by using low quality settings as there are a number of places that the shaders we use may fail to display properly (outlined in the FAQ)
+
+### The global volume
+
+The global volume is an element in the scene heirarchy which contains a "Volume" and a "Volume Setting Listener script"
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/db3d1dc0-73ec-445d-ac91-aa3c99fae95b)
+
+The settings for this are a little much to individually address so the following images outline what this should look like for the purposes of it working but nothing is preventing you from customising this.
+
+> Note that you will need to click "new" in the volume profile and create a profile object to set these settings correctly and ensure that the Priority is 1 and not 0
+
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/fa931d4a-8449-4ff6-bc64-962cc1edd2e7)
+
+### The Sky and Fog Volume
+
+Same deal as the above, this is another element in the scene with a "Volume" component on it but this time we are going to be controlling the Fog and sky values.
+
+> This one should be Priority 0
+
+As before these are some general settings you can use but nothing is preventing you from changing these to alter your maps visuals.
+
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/f101bf89-0369-4317-98e7-0bff2925a4dd)
+
+### Light probes
+
+Go to Tools > ChurnVector > Generate Light Probes
+
+### Reflection probes
+
+Reflection probes need to be manually added and are used for reflective surfaces to have something to, reflect.
+In order to add these create a new empty in your hierarchy and then create another empty underneath it.
+In the second empty add a component "Reflection Probe" and from now on, duplicate that empty to create more probes.
+
+Reflection probes are edited by hitting the three dots icon (see image) and can be altered in size by hitting the small boxes on each side of the visual element. If you don't see anything in scene make sure gizmos are turned on (also image)
+
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/725aae3b-9b91-475f-a7a5-27c76a3b3d86)
+
+A good rule of thumb here is to use as few of these as possible without overlapping them or having a probe go through a wall. For outdoor scenes you probably won't want to add these on the outside of buildings as thats really hard to get right, just stick with interiors and around important objects.
+
+### THE SUN THE SUN THE SUN
+
+For outdoor scenes you will likely want a sun, the default one provided by unity works fine but if you find its too bright lower the intensity OR modify the exposure settings in the Sky and Fog Volume.
+A value of 20 is a good intensity for a sun.
+
+# FAQ
+
+### My scene has a fog volume but nothing I do makes it visible
+Turn on the effects by hitting this button
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/017cb586-4115-4634-81ac-736572145352)
+
+### After a light bake some or all of my stuff is solid black or very dark
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/eecb1b72-e3e4-4bd8-a566-c7c05cb79b33)
+
+This happens when an objects material does not have a MaskMap to give it values for masking. If you do not have a maskmap for your materials the simplest sollution is to make a solid green texture and assign that as the MaskMap for the objects material.
