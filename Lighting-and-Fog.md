@@ -13,7 +13,7 @@ The lighting setup we use generally includes:
 
 Running through these in order:
 
-### Scene Lighting settings
+## Scene Lighting settings
 
 The scene lighting settings can be found in the rightmost pane under "Lighting". If this is not visible go to window > panels > lighting to add it.
 For the final bake your settings will be dependent on the size and style of map. As an examplem these are the values used for the Office map.
@@ -26,7 +26,7 @@ For the purposes of developing a new map you will likely want to lower these val
 
 The results will not look great but you can confirm everything is working by using low quality settings as there are a number of places that the shaders we use may fail to display properly (outlined in the FAQ)
 
-### The global volume
+## The global volume
 
 The global volume is an element in the scene heirarchy which contains a "Volume" and a "Volume Setting Listener script"
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/db3d1dc0-73ec-445d-ac91-aa3c99fae95b)
@@ -37,7 +37,7 @@ The settings for this are a little much to individually address so the following
 
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/fa931d4a-8449-4ff6-bc64-962cc1edd2e7)
 
-### The Sky and Fog Volume
+## The Sky and Fog Volume
 
 Same deal as the above, this is another element in the scene with a "Volume" component on it but this time we are going to be controlling the Fog and sky values.
 
@@ -47,11 +47,11 @@ As before these are some general settings you can use but nothing is preventing 
 
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/f101bf89-0369-4317-98e7-0bff2925a4dd)
 
-### Light probes
+## Light probes
 
 Go to Tools > ChurnVector > Generate Light Probes
 
-### Reflection probes
+## Reflection probes
 
 Reflection probes need to be manually added and are used for reflective surfaces to have something to, reflect.
 In order to add these create a new empty in your hierarchy and then create another empty underneath it.
@@ -63,12 +63,12 @@ Reflection probes are edited by hitting the three dots icon (see image) and can 
 
 A good rule of thumb here is to use as few of these as possible without overlapping them or having a probe go through a wall. For outdoor scenes you probably won't want to add these on the outside of buildings as thats really hard to get right, just stick with interiors and around important objects.
 
-### THE SUN THE SUN THE SUN
+## THE SUN THE SUN THE SUN
 
 For outdoor scenes you will likely want a sun, the default one provided by unity works fine but if you find its too bright lower the intensity OR modify the exposure settings in the Sky and Fog Volume.
 A value of 20 is a good intensity for a sun.
 
-### Actually baking the lighting
+## Actually baking the lighting
 
 **Tools > Churn Vector > Update Lighting** to bake a new lightmap for your scene. If you find this is taking too long consider lowering some of the lighting settings you set above such as the lightmap resolution or samples.
 
