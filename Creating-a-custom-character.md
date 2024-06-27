@@ -74,12 +74,12 @@ You can back out of the prefab at any time by clicking the arrow on the Hierarch
 
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/01fe21aa-5b2d-4c70-b9ff-7d5c2c339808)
 
-For now lets stay editing the prefab.
+For now lets stay editing the prefab (just double click on it in the project window to re-enter editing if you left it)
 
 In Churn Vector, all characters are spawned into the world via the character loaders. In the example scene you can see these as cardboard cutout characters.
 In order to make your new character able to be spawned from one of these loaders they need a few components attached to them which we will now do
 
-To start with, open the prefab you made via the Project window and in the Heirachy panel you should see the prefab itself and then underneath it, your character.
+For the purposes of this guide we will call the base element of the prefab the "root" and the imported character model the "Model"
 
 ![NewCharacter1](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/c1e97455-2aab-461a-93ef-7b9da60ab360)
 
