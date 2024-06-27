@@ -2,12 +2,12 @@ First you need to create a mod profile object by right clicking in your project 
 
 Custom characters get added to the game by replacing existing characters, or by being placed in a custom level.
 
-# Adding a new character
+## Adding a new character
 
 This guide assumes you have run through the [new project guide](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-new-modding-project) and have a working example scene, this guide does not include adding the parts necessary to make a predator (player or NPC) character.
 You can find how to do that on its own in another guide but this guide will be a required step to reach that point.
 
-# Part 0 - A note about clothes
+### A note about clothes
 
 Before we start I want to make note that all characters in churn vector have a layer of clothing which can be 'stripped' from them through a few means ingame, if your character has clothes that you want to be able to strip off you will need to export them from blender as **two** separate meshes within the same .fbx file. One with the clothes and one without them, both at the same point in the file so that they overlap eachother and both as a single object respectively.
 
@@ -16,7 +16,7 @@ Similarly if I only have a naked kobold, then I just need the body.
 
 If your model has no clothes or only clothes and no naked variant then you can simply not define the clothing values that we will do later in this guide and it will keep the model as is instead of trying to swap between a clothed and naked version.
 
-# Part 1 - Importing the character
+## Importing the character
 
 To start with, you will need to export your character and their armature as a .fbx. In Churn Vector we've opted to use FBX scaling units, in blender when exporting you can choose this here:
 
@@ -31,18 +31,25 @@ Likewise, drag any textures, normal and mask maps into the project (Make sure to
 Once imported, select the model from the project window and in the Inspector panel, open the rig tab.
 Click on the Animation Type dropdown and select "Humanoid" then click Apply
 
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/10872b2e-4b0c-425b-880d-ee86a4c98f75)
+
 Once applied, click on Configure to enter Avatar Configuration and make sure all of the bones that your model has are set up in the correct slots
 Scroll down and under Pose select "Enforce T-pose"
 
-> Note that our game does not use the fingers or toes in most animations. If your character has these you may want to pose them in the Avatar Configuration window to be in an idle pose rather than perfectly T-posed
+> Note that our game does not use the fingers or toes in **most** animations. If your character has these you may want to pose them in the Avatar Configuration window to be in an idle pose rather than perfectly T-posed
 
 Once in a T-pose you will need to do some fitting, the character will likely have imported not at a zero point so, to make this simple go to the top menu, click on GameObject->3D Objects->Plane to insert a flat plane into the view.
+
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/5ae669be-c85a-438d-9d8e-a5109fcc8c9a)
+
 Select the plane and then, in the Inspector panel, scroll down to the bottom and change the Position to be 0, 0, 0
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/ebe2b305-191a-4baf-8607-76fb91ab6705)
+
 Click on the hip bone of your avatar and use it to move them up and down so that their feet are placed on the plane. Once done, delete the plane.
 
 Click apply and then Done to return to the example scene.
 
-# Part 2 - Configuring Materials
+## Configuring Materials
 
 Now that the avatar is imported as a humanoid we need to extract the materials to use the ones Churn Vector does
 Go back to the imported model and open the Materials tab, click on "Extract Materials" and place them in a new folder named "Materials"
@@ -56,6 +63,8 @@ Setting materials up is as follows:
 3) Do the same for the other maps you have that the material accepts (Remembering to unlock and re-lock the inspector as you go)
 4) Don't change any of the other settings, these are mostly controlled by the game and you can experiment with them later
 
+## Making a character prefab
+
 Once all of the materials are set up, Right click in your project window and create a new Prefab.
 Open the prefab by double clicking on it. Drag your imported model in from the project window and then, in the inspector, set their X and Z position to 0 and the Y position to -1.
 
@@ -63,7 +72,7 @@ Open the prefab by double clicking on it. Drag your imported model in from the p
 
 Back out of the prefab by clicking the arrow on the Hierarchy or the name of the scene in your scene window.
 
-# Part 3 - Making the character prefab work with character loaders
+## Making the character prefab work with character loaders
 
 In Churn Vector, all characters are spawned into the world via the character loaders. In the example scene you can see these as cardboard cutout characters.
 In order to make your new character able to be spawned from one of these loaders they need a few components attached to them which we will now do
@@ -91,7 +100,7 @@ For now we will only be using the Decalable Collider and Civilian scripts so cli
 > In the following list you will be asked to select elements from a few search menus, sometimes the elements in the search window will be hidden by default, if that happens there will be a crossed out eye icon in the selection windows menu that you can click on to disable hiding.
 
 
-### To configure the Civilian script:
+### Configuring the Civilian script:
 
 Firstly look at you model, you should see a second transform gizmo labeled "Nose". Place this on the top of your characters nose!
 Now setting up the script values:
