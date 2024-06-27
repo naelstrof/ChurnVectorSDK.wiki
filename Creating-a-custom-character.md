@@ -108,7 +108,7 @@ For now we will only be using the Decalable Collider and Civilian scripts so cli
 Firstly look at you model, you should see a second transform gizmo labeled "Nose". Place this on the top of your characters nose!
 If you can't see it, click on the gizmos button
 
-![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/06c7f5bf-c5fc-4793-98e9-5129d58aaa6a)
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/15798c9d-4209-432b-aade-8d8a70e95695)
 
 Now setting up the script values:
 
