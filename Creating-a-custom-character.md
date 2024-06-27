@@ -101,10 +101,15 @@ For now we will only be using the Decalable Collider and Civilian scripts so cli
 
 > In the following list you will be asked to select elements from a few search menus, sometimes the elements in the search window will be hidden by default, if that happens there will be a crossed out eye icon in the selection windows menu that you can click on to disable hiding.
 
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/00689ed7-43ab-4fcd-94cf-5a40fdc6743a)
 
 ### Configuring the Civilian script:
 
 Firstly look at you model, you should see a second transform gizmo labeled "Nose". Place this on the top of your characters nose!
+If you can't see it, click on the gizmos button
+
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/06c7f5bf-c5fc-4793-98e9-5129d58aaa6a)
+
 Now setting up the script values:
 
 1) Volume Solid is how large they should make the players "assets" when first consumed - The default of 8 is a good value for very large characters where someone small like Gruff is good at around 4.
