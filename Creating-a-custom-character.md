@@ -71,6 +71,7 @@ Open the prefab by double clicking on it. Drag your imported model in from the p
 > If you have a naked and clothed version these will be clipping through eachother currently, go ahead and expand the Hierarchy to show your armature and meshes. Click on the naked mesh and then in your inspector window click on the tick next to the name in order to disable it. We will configure the clothing values in Part 2 to toggle between the clothed and naked version by programatically enabling and disabling meshes like this.
 
 You can back out of the prefab at any time by clicking the arrow on the Hierarchy or the name of the scene in your scene window.
+
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/01fe21aa-5b2d-4c70-b9ff-7d5c2c339808)
 
 For now lets stay editing the prefab.
