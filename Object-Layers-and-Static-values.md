@@ -15,7 +15,7 @@ Likewise above, things you add to your scene are going to need some Static flags
 
 These control a lot of important stuff but for ease of use the following examples should suit most needs without going and explaining what they do in fine detail (you can find Unity docs on these if you want to know more)
 
-### Example 1: Object that NPC's need to path around and isn't part of the map geo like a table or such
+### Example 1: Object that NPC's need to path around and isn't part of the map geo like a table or a bucket
 
 In this case you need to hit the tickbox next to static in order for it to turn on "Navigation Static" as this is deprecated and Unity won't let you just toggle it on yourself (despite the fact that we still use this for our navmesh generation...)
 
