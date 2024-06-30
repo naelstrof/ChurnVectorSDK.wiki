@@ -19,6 +19,8 @@ These control a lot of important stuff but for ease of use the following example
 
 In this case you need to hit the tickbox next to static in order for it to turn on "Navigation Static" as this is deprecated and Unity won't let you just toggle it on yourself (despite the fact that we still use this for our navmesh generation...)
 
+Then you want to untick "Contribute to GI" and "Batching Static" as this object is not going to be part of the GI light bake.
+
 ### Example 2: An entire building
 
-In this case since this is part of the map geo we want this to be fully static
+In this case since this is part of the map geo we want this to be fully static and included as part of the GI bake
