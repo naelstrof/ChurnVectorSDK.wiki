@@ -74,6 +74,16 @@ A value of 20 is a good intensity for a sun.
 
 Baking high quality lighting can take a long time so its best to ensure everything is working with basic settings before increasing them.
 
+## A note about baked lighting when it comes to Global Illumination
+
+By far the most costly part of baking a lightmap is the global illumination, this is both processing intensive and uses a TON of your RAM when doing so. A single 2k lightmap will result in 6gb of your RAM being used for the GI portion of it pre compression and Unity bakes all of them at once, if you find you are running out of memory you can try increasing your systems paging file size or lowering the lightmap size.
+
+To help limit the amount of GI calculations you need to run, make sure that you are setting the static flags for Contributing to GI correctly, you shouldn't have props and non geo assets marked for it.
+
+An easy way to tell if you have something wrongly marked for GI is to enable "Baked lightmap" in your viewport shaders to see whats going to be included
+
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/41aef876-c0ae-449a-bb2b-7223f6e68755)
+
 # FAQ
 
 ### My scene has a fog volume but nothing I do makes it visible
