@@ -26,6 +26,10 @@ The "OverrideGroups" list is used to tell a character what group they belong to 
 
 The "Override Use By Groups" is a group list that will make this NPC a valid target for a predator NPC to consume who is in a group listed here.
 
+## Layers and Static flags
+
+Please see [HERE](https://github.com/naelstrof/ChurnVectorSDK/wiki/Object-Layers-and-Static-values) on how to configure your props and map geo, getting this wrong will result in way longer light baking times.
+
 ##  Lighting + Sky and Fog Volume
 
 Lighting in itself is a large topic, to get your map looking like the base CV maps please see this extended page [HERE](https://github.com/naelstrof/ChurnVectorSDK/wiki/Lighting-and-Fog)
