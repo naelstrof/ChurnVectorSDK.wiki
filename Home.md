@@ -11,8 +11,11 @@ With that done, you can look into either adding a custom character (this is the 
 
 ### Importing a custom character
 [Importing a custom character (basic)](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-custom-character)
+
 [Testing a mod locally](https://github.com/naelstrof/ChurnVectorSDK/wiki/Testing-and-uploading-your-mod)
+
 [Getting your genitals working](https://github.com/naelstrof/ChurnVectorSDK/wiki/Giving-your-character-a-working-wang)
+
 [Enabling penetration](https://github.com/naelstrof/ChurnVectorSDK/wiki/Character-penetration)
 
 ### Creating a custom map
