@@ -15,8 +15,10 @@ In the case of Gruff, the initial entry point is an empty element placed under t
 
 Its a good idea to try and match the example given above in terms of count, more complex characters might require more or less but overall you should aim to have the majority of their body covered in length by these just in case someone is using a modded player with larger assets.
 
-The additional settings here are fairly self explanatory but as an example, this is what Gruff's looks like:
+The additional settings here are fairly self explanatory but as an example, this is the Gruff and Possum settings respectively:
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/a18c7190-c52c-4f52-8d85-a4817292855b)
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/63f4117a-fdb2-4acc-b242-a279a8c4f756)
+
 
 ### Secondly we need a Penetrable Procedural Script
 
