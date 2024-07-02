@@ -5,10 +5,17 @@ Here you can learn how to create a new modding project, create modded characters
 The wiki is in pretty rough shape at the moment, consider contributing!
 
 ## Getting started
-If you are new to modding ChurnVector then read the following articles in the order they appear, any page is likely to have pre-requisite knowledge that a prior article explains.
+If you are new to modding ChurnVector then to get started head over to the [Creating a new project](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-new-modding-project) page to get stuck in.
 
-1. [Creating a new project](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-new-modding-project)
-2. [Importing a custom character (basic)](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-custom-character)
-3. [Testing a mod locally](https://github.com/naelstrof/ChurnVectorSDK/wiki/Testing-and-uploading-your-mod)
-4. [Getting your genitals working](https://github.com/naelstrof/ChurnVectorSDK/wiki/Giving-your-character-a-working-wang)
-5. [Creating a basic map](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-new-map:-Basics)
+With that done, you can look into either adding a custom character (this is the easiest option to start with) or adding a custom map and potentially, a bunch of assets with it.
+
+### Importing a custom character
+[Importing a custom character (basic)](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-custom-character)
+[Testing a mod locally](https://github.com/naelstrof/ChurnVectorSDK/wiki/Testing-and-uploading-your-mod)
+[Getting your genitals working](https://github.com/naelstrof/ChurnVectorSDK/wiki/Giving-your-character-a-working-wang)
+[Enabling penetration](https://github.com/naelstrof/ChurnVectorSDK/wiki/Character-penetration)
+
+### Creating a custom map
+[Creating a basic map](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-new-map:-Basics)
+
+> Please note that Churn Vector does not support custom scripts on workshop mods - trying to upload a mod with a custom script will result in it being stripped from the mod and will likely cause it to fail to work when subscribed to.
