@@ -170,6 +170,15 @@ Congratulations, you have imported your character into the game with all of the 
 An important note here is that this will not add your character to any existing maps in the game as they are considered a new prefab rather than over-writing an old one.
 In order to do this please refer to the Mod Profile section of the new project document!
 
+## Where do I go from here?
+
+There are some segmented guides on specific topics you can find here:
+Making your character into a pred: [here](https://github.com/naelstrof/ChurnVectorSDK/wiki/Giving-your-character-a-working-wang)
+
+Making them penetrable: [here](https://github.com/naelstrof/ChurnVectorSDK/wiki/Character-penetration)
+
+Making them able to penetrate: TODO
+
 ### FAQ
 #### My character is digitgrade and the animations make their legs break
 
