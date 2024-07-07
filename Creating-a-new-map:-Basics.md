@@ -34,6 +34,10 @@ Please see [HERE](https://github.com/naelstrof/ChurnVectorSDK/wiki/Object-Layers
 
 Lighting in itself is a large topic, to get your map looking like the base CV maps please see this extended page [HERE](https://github.com/naelstrof/ChurnVectorSDK/wiki/Lighting-and-Fog)
 
+## Objectives
+
+To set up objectives please read [HERE](https://github.com/naelstrof/ChurnVectorSDK/wiki/Setting-up-Objectives)
+
 ## Localisation
 
 How to do locals here
