@@ -14,6 +14,7 @@ Now on the Canvas object, create a Canvas component and a Canvas Scaler componen
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/db7624f7-fc89-448b-a590-c96933cee42e)
 
 Next up, the Backing element (this is the actual like, fade out background element)
+
 This will already contain a Rect Transform due to being a child of the above component so just add the Canvas Renderer, Image and Canvas Group components.
 
 Make them like this but feel free to play around and change stuff
@@ -39,6 +40,7 @@ Similarly if you only want one line to display on a particular camera motion, on
 Ok now that we have all of the pre-requisites out of the way lets actually make the cutscene.
 
 Using the Cutscene empty mentioned above (make one now if you don't have it) add the Cutscene Player script and change its Trigger Event to "LevelStart".
+
 The LevelStart event is always raised at the start of a level so we can use this to trigger the cutscene. Likewise if we wanted a cutscene to play mid-level you can raise your own event through something like a button press to trigger a cutscene this way.
 
 Cutscene "scenes" have a bunch of elements and values to fill out. Most of these should be self explanatory (and in some cases may require the same thing more than once) but for the purposes of this guide we will run through making a basic fade in cutscene.
