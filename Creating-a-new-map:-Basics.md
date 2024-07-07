@@ -2,6 +2,8 @@
 Before you make a map its important to understand a few things about how a map is structured in Churn Vector.
 To start with lets use the example scene as it already has the basic elements of a working map included in it.
 
+> Note that there is a lot more you can do with maps including objectives, cutscenes and even custom animations on sex/needs stations. See the wiki home page to see a list of possible topics we've written about so far!
+
 ## Need stations
 
 "Need station" is a script component that we use to denote anything that can be interacted with by either the player or an NPC.
