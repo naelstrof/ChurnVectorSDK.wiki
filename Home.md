@@ -21,6 +21,7 @@ With that done, you can look into either adding a custom character (this is the 
 * [Lighting and Fog](https://github.com/naelstrof/ChurnVectorSDK/wiki/Lighting-and-Fog)
 * [Localisation and Text](https://github.com/naelstrof/ChurnVectorSDK/wiki/Localisation)
 * [Objectives manager](https://github.com/naelstrof/ChurnVectorSDK/wiki/Setting-up-Objectives)
+* [Cutscenes](https://github.com/naelstrof/ChurnVectorSDK/wiki/Cutscenes)
 
 > Please note that Churn Vector does not support custom scripts on workshop mods - trying to upload a mod with a custom script will result in it being stripped from the mod and will likely cause it to fail to work when subscribed to.
 
