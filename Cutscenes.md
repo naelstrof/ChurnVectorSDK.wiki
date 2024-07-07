@@ -27,7 +27,7 @@ Make them like this but feel free to play around and change stuff
 
 As part of the cutscene we want to tell the player what the mission is through Dialog components.
 
-To do this, make a dialog object and then for each line that you want to be displayed for that instance of dialog, add them to the list and select them from the string table.
+To do this, make a dialog **object** (not a component on an empty like above) and then for each line that you want to be displayed for that instance of dialog, add them to the list and select them from the string table.
 
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/8dc3d0e1-23e7-4cd1-b5ac-5335104b2643)
 
