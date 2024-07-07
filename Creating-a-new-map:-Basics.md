@@ -40,7 +40,7 @@ To set up objectives please read [HERE](https://github.com/naelstrof/ChurnVector
 
 ## Localisation
 
-How to do locals here
+See [Localisation and Text](https://github.com/naelstrof/ChurnVectorSDK/wiki/Localisation)
 
 ## Uploading your mod map
 
