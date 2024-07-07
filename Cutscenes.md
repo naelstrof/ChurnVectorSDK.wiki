@@ -51,11 +51,12 @@ Its a long list so element 3 exists twice to show where the images join.
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/9f83c538-0b1d-405b-9f1a-352cd48ad3f7)
 
 Lets go through these in order. 
+
 **Element 0** is the background fade out that happens prior to the dialog being displayed. (using the backing element)
 
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/98de08d5-2a49-42d0-ac41-d913ce586a54)
 
-**Element 1 **is the trigger to start the briefing music:
+**Element 1** is the trigger to start the briefing music:
 
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/06e429ab-c099-4ada-9846-64d0dcd3678f)
 
