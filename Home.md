@@ -19,6 +19,7 @@ With that done, you can look into either adding a custom character (this is the 
 * [Creating a basic map](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-new-map:-Basics)
 * [Object layers and Statics](https://github.com/naelstrof/ChurnVectorSDK/wiki/Object-Layers-and-Static-values)
 * [Lighting and Fog](https://github.com/naelstrof/ChurnVectorSDK/wiki/Lighting-and-Fog)
+* [Localisation and Text](https://github.com/naelstrof/ChurnVectorSDK/wiki/Localisation)
 * [Objectives manager](https://github.com/naelstrof/ChurnVectorSDK/wiki/Setting-up-Objectives)
 
 > Please note that Churn Vector does not support custom scripts on workshop mods - trying to upload a mod with a custom script will result in it being stripped from the mod and will likely cause it to fail to work when subscribed to.
