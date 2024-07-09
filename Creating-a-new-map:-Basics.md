@@ -62,8 +62,6 @@ Regardless, once these are both addressable they need to have the right tag appl
 
 Once these are done you should be able to go and hit "Build Locally" on the mod profile to build it.
 
-If everything worked and you got no errors, launching the real game will also show your mod, you will need to delete it from your appsettings (which open when you build it) for this to not happen.
+If everything worked and you got no errors, hit Upload to Steam and were all done! Happy bug fixing~
 
 If you are having problems, checking your unity player log will give you the output from the game, this can be found in AppData\LocalLow\ArchivalEugeneNaelstrof\ChurnVector
-
-Once thats all good hit Upload to Steam and were all done! Happy bug fixing~
