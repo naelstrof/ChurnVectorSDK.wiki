@@ -42,4 +42,30 @@ See [Localisation and Text](https://github.com/naelstrof/ChurnVectorSDK/wiki/Loc
 
 ## Uploading your mod map
 
-The mod profile, mod category (using the default one can cause clashes in order) and level definition details here
+To actually build and upload your mod you need 3 new assets, the Level, Level Category and Mod Profile. All of these can be created via the data category in the create menu. (right click your project window)
+
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/d4775b93-436a-4ccf-80e5-c693a750b753)
+
+Ensure you have some strings set up for these, you will need a category name, a level name and a level description. Fill these out in the respective objects and then link them together by including the category in the level object and the level in the mod profile.
+
+Fill out anything like the preview icons, mod title yadda yadda, these should be fairly self describing.
+
+Importantly however, you must set the tags on your level and mod category by marking them both as addressable.
+
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/b968a764-1e61-48f9-8099-d0156213a79a)
+
+You can either choose the default modding group or create and then rename your own. 
+
+Regardless, once these are both addressable they need to have the right tag applied, the level has ChurnVectorLevel and the category, ChurnVectorCategory.
+
+![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/285edd4e-f30c-42ba-affe-80d3db31f5f0)
+
+Once these are done you should be able to go and hit "Build Locally" on the mod profile to build it.
+
+If everything worked and you got no errors, launching the game in the example scene should now show your new level if you load and back out of it.
+
+Similarly launching the real game will also show your mod, you will need to delete it from your appsettings (which open when you build it) for this to not happen.
+
+If you are having problems, checking your unity player log will give you the output from the game, this can be found in AppData\LocalLow\ArchivalEugeneNaelstrof\ChurnVector
+
+Once thats all good hit Upload to Steam and were all done! Happy bug fixing~
