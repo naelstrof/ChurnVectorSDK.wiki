@@ -62,6 +62,8 @@ Regardless, once these are both addressable they need to have the right tag appl
 
 Once these are done you should be able to go and hit "Build Locally" on the mod profile to build it.
 
-If everything worked and you got no errors, hit Upload to Steam and were all done! Happy bug fixing~
+Once the build is finished you will be shown where the build files are located. Launching the game from steam will automatically load up this built mod so in order to test changes you will need to build, close unity and then open the game each time to see how it looks in the real game.
+
+There can be some things that are slightly different ingame than in the editor, namely shaders, so test before you publish to steam!
 
 If you are having problems, checking your unity player log will give you the output from the game, this can be found in AppData\LocalLow\ArchivalEugeneNaelstrof\ChurnVector
