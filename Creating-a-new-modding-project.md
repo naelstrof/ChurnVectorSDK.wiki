@@ -42,6 +42,12 @@ In the event you don't want to use a GUI then you will need to manually set up t
 3. `git submodule init`
 4. `git submodule update`
 
+## Updating the SDK version in an existing project
+
+If the SDK updates and you have an existing project you have a couple of ways to handle this. The first is to wait until the demo project is updated to use the new version of the SDK and then simply move your content to a new project (or just merge it into your project but that might break stuff)
+
+Alternatively you can manually update the SDK version (though you won't get any example map changes if you do) by navigating to Packages/ChurnVectorSDK and doing a git pull to get the latest files but this means you will potentially be getting a newer version of the SDK than the base game is running on steam so be sure to test your mods if you do this, prior to uploading them.
+
 ## FAQ
 ### When I open the example scene only a grey box displays/some things look invisible when I hit play
 
