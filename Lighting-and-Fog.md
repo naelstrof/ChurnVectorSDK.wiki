@@ -49,7 +49,19 @@ As before these are some general settings you can use but nothing is preventing 
 
 ## Light probes
 
-Go to Tools > ChurnVector > Generate Light Probes
+Light probes are a thing you can research as a general Unity skill HOWEVER we have included a script to automate generating these that you can find at 
+Tools > ChurnVector > Generate Light Probes
+
+That said, this is not something you can just, run, without knowing a little bit about it.
+
+The script places light probes with a set density on any surface it finds. By default its configured to work in small indoor maps like the ones we included in the base game. If you go and run it without modifying this value on a large open map you're going to end up looking like this
+
+![image](https://github.com/user-attachments/assets/84d22852-36fb-4cc1-b91b-9674390f967b)
+
+Baking the above results in a 1gb light data asset which is absurd. To alter this all you need to do is open the script and change the following values to something larger to get a less dense result (theres more you can play around with as well but this is the fastest way to make larger maps more optimised)
+
+![image](https://github.com/user-attachments/assets/8eff766f-a42d-4fc8-99d4-b0c620e245f3)
+
 
 ## Reflection probes
 
