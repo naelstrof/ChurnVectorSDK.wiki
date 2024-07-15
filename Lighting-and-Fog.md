@@ -94,3 +94,10 @@ Turn on the effects by hitting this button
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/eecb1b72-e3e4-4bd8-a566-c7c05cb79b33)
 
 This happens when an objects material does not have a MaskMap to give it values for masking. If you do not have a maskmap for your materials the simplest sollution is to make a solid green texture and assign that as the MaskMap for the objects material.
+
+### Unity crashes while finishing a bake
+
+Theres a few reasons this can happen, you might be running out of RAM or memory. Check your editor log for more information.
+Things you can try that I've found can help are
+* Close unity and re-open it prior to doing any baking so theres as little memory being used as possible
+* Delete the folder the light bake creates and clear your GI cache between settings changes (I've run into crashes where these two fixed them)
