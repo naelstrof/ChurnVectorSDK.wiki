@@ -23,6 +23,9 @@ With that done, you can look into either adding a custom character (this is the 
 * [Objectives manager](https://github.com/naelstrof/ChurnVectorSDK/wiki/Setting-up-Objectives)
 * [Cutscenes](https://github.com/naelstrof/ChurnVectorSDK/wiki/Cutscenes)
 
+### General concepts
+* [Addressables](https://github.com/naelstrof/ChurnVectorSDK/wiki/Addressables)
+
 > Please note that Churn Vector does not support custom scripts on workshop mods - trying to upload a mod with a custom script will result in it being stripped from the mod and will likely cause it to fail to work when subscribed to.
 
 > If you have something you want to add like an NPC behaviour, please raise a pull request against this repository and we can review it for possible addition to the SDK
