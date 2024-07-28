@@ -1,3 +1,5 @@
+> If you are having problems, checking your unity player log will give you the output from the game, this can be found in AppData\LocalLow\ArchivalEugeneNaelstrof\ChurnVector and is critical to finding problems that work in editor but not ingame
+
 # Basic concepts in mapping for CV
 Before you make a map its important to understand a few things about how a map is structured in Churn Vector.
 To start with lets use the example scene as it already has the basic elements of a working map included in it.
@@ -50,7 +52,7 @@ Ensure you have some strings set up for these, you will need a category name, a 
 
 Fill out anything like the preview icons, mod title yadda yadda, these should be fairly self describing.
 
-Importantly however, you must set the tags on your level and mod category by marking them both as addressable.
+Importantly however, you must set the tags on your level and mod category by marking them both as addressable. (Anything included with your mod needs to be in the same addressables group, even custom characters so if you have a character mod separate to the map, ensure you duplicate their prefab and use the correct group for the one going into the map)
 
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/b968a764-1e61-48f9-8099-d0156213a79a)
 
@@ -65,5 +67,3 @@ Once these are done you should be able to go and hit "Build Locally" on the mod 
 Once the build is finished you will be shown where the build files are located. Launching the game from steam will automatically load up this built mod so in order to test changes you will need to build, close unity and then open the game each time to see how it looks in the real game.
 
 There can be some things that are slightly different ingame than in the editor, namely shaders, so test before you publish to steam!
-
-If you are having problems, checking your unity player log will give you the output from the game, this can be found in AppData\LocalLow\ArchivalEugeneNaelstrof\ChurnVector
