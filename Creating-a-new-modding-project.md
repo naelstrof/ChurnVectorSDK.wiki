@@ -1,5 +1,9 @@
 This wiki contains information on setting up a new modding project to a state that will allow you to start any of the other modding guides defined here.
 
+## Important troubleshooting note
+
+Because of the way Churn Vector loads mods, if you are subscribed to mods on the steam workshop and open up the SDK in Unity, it will attempt to load those mods in your editor which can cause a bunch of problems. If you are seeing errors you can't explain and nothing contained in this Wiki solves your problem, remove all mods from your machine to ensure its not just because the editor doesn't like you having someone elses mod loaded up!
+
 ## Downloading the SDK
 
 To start, install [Github Desktop](https://desktop.github.com/), and use it to clone the example modding project: `https://github.com/naelstrof/ChurnVectorModdingExample.git`
@@ -49,6 +53,12 @@ If the SDK updates and you have an existing project you have a couple of ways to
 Alternatively you can manually update the SDK version (though you won't get any example map changes if you do) by navigating to Packages/ChurnVectorSDK and doing a git pull to get the latest files but this means you will potentially be getting a newer version of the SDK than the base game is running on steam so be sure to test your mods if you do this, prior to uploading them.
 
 ## FAQ
+### When I open the example scene the prefabs in the hierachy show as missing
+
+This most commonly happens when the SDK has not imported correctly into unity. To fix this, look for the ChurnVectorSDK in your Packages folder under the Project tab. Right click on it and hit "Re-import".
+
+If the folder does not exist at all you may need to click "Re-Import all" on the packages folder, this will take a bit of time.
+
 ### When I open the example scene only a grey box displays/some things look invisible when I hit play
 
 This can happen when Unity fails to convert assets to .fbx via blender, sometimes this can happen and Unity won't inform you that this is the problem and even if you have Blender installed to the correct version, theres a chance Unity is not aware of it.
