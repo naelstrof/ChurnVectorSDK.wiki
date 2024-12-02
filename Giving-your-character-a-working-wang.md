@@ -124,7 +124,27 @@ Next we want to do the following to the Character Animator Controller script
 
 4) Optionally add the dick mesh renderer to the Xray renderers list if you want their bits out when the player is seeing them through walls
 
-5) 
+## The Civilian Script
+
+Open up the civilian script on your character and assign the VoreContainer value to the BallRoot bone of your bits.
+
+![Thing9](https://github.com/user-attachments/assets/8222d927-abe9-442d-a49f-b0deb1da6f25)
+
+## The Penetrator Jiggle Deform Script
+
+Last script to change, we need to add (if we haven't already) a Penetrator Jiggle Deform script to either the root prefab of our character (some of our characters have it on their fbx but its easier this way)
+
+With that added just copy the following settings, replacing the root transform and renderers with the ones from your model
+
+![Thing8](https://github.com/user-attachments/assets/2ff1133c-5f7a-4c53-976e-af29d0bb3d45)
+
+Dropdown the sub mesh mask option and make sure only the shaft is ticked (this is a checkbox thing so open it again to be sure its right)
+
+Now click "Edit position and Orientation" and a control will appear in the view port, allowing you to move the start of the shaft around if its been misplaced. Get this aligned along the shaft as well as you can and once done simply click off the model.
+
+There are settings for curvature and such in the scipt you can change if you want to experiment with them.
+
+Congrats, you should now be able to fill your balls and paint the walls in all CV maps!
 
 ## FAQ
 
