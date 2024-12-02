@@ -177,7 +177,7 @@ Making your character into a pred: [here](https://github.com/naelstrof/ChurnVect
 
 Making them penetrable: [here](https://github.com/naelstrof/ChurnVectorSDK/wiki/Character-penetration)
 
-Making them able to penetrate: TODO
+Making them able to penetrate: [here](https://github.com/naelstrof/ChurnVectorSDK/wiki/Character-penetration)
 
 ### FAQ
 #### My character is digitgrade and the animations make their legs break
