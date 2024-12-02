@@ -1,8 +1,3 @@
-# This document is a work in progress and may not be correct nor finished!
-
-This article contains information on how to add a cock to your imported character that is capable of voring targets like the player does.
-Importing your own character is a pre-requisite to this and should be done first.
-
 This guide assumes you already have a penis+balls model that is fully rigged, if this is not the case then you will want to start with some youtube guides on how to model and rig in blender.
 
 Churn Vector uses 3 distinct shaders to work, if your character is a fully joined model (as in, the genitals is part of the same mesh as the body) or your characters genitals are one piece then you will need to duplicate the material they are assigned in blender so that while keeping the same texture and properties, the body, penis shaft and balls are independent materials.
