@@ -172,7 +172,6 @@ In order to do this please refer to the Mod Profile section of the new project d
 
 ## Where do I go from here?
 
-There are some segmented guides on specific topics you can find here:
 Making your character into a pred: [here](https://github.com/naelstrof/ChurnVectorSDK/wiki/Giving-your-character-a-working-wang)
 
 Making them penetrable: [here](https://github.com/naelstrof/ChurnVectorSDK/wiki/Character-penetration)
