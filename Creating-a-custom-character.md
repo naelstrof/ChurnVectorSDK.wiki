@@ -33,8 +33,10 @@ Click on the Animation Type dropdown and select "Humanoid" then click Apply
 
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/10872b2e-4b0c-425b-880d-ee86a4c98f75)
 
-Once applied, click on Configure to enter Avatar Configuration and make sure all of the bones that your model has are set up in the correct slots
-Scroll down and under Pose select "Enforce T-pose"
+Once applied, click on Configure to enter Avatar Configuration and make sure all of the bones that your model has are set up in the correct slots.
+If your avatar has a Jaw bone you will need to un-assign that bone or Unity will default it to being open.
+
+Once done, scroll down and under Pose select "Enforce T-pose"
 
 > Note that our game does not use the fingers or toes in **most** animations. If your character has these you may want to pose them in the Avatar Configuration window to be in an idle pose rather than perfectly T-posed
 
