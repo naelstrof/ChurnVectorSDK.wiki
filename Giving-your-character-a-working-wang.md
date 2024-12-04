@@ -23,12 +23,12 @@ To get our mighty tool working in Churn Vector the first thing we need to do is 
 
 ![shaftstuff](https://github.com/user-attachments/assets/7c84ef73-3fa5-486e-8ed2-8063c8d187d6)
 
-> Note the bone structure in this example, the shaft has a single bone for the entire thing which is then weight painted to the entire shaft. If you have a pre existing dick that has multiple bones for the shaft you can easily convert to this by just entering blenders edit mode with the armature selected, clicking two bones and hitting Alt+M to merge two bones, do this for all of them until its just one bone and then reposition it to be correct.
+### Your bone structure MUST match the above, we have custom packages for jiggle physics which expects certain bone chain lengths. In some cases you can deviate from the above but for someone just getting started I would strongly suggest you do not try and do anything but that.
+
+In the above, the shaft has a single bone for the entire length which is then weight painted to the entire shaft. If you have a pre existing dick that has multiple bones for the shaft you can easily convert to this by entering blenders edit mode with the armature selected, clicking two bones and hitting Alt+M to merge two bones, do this for all of them until its just one bone and then reposition it to be correct.
 Doing it this way should join all of the weights as well to leave you with one bone thats weighted to the entire shaft.
 
 You will also notice that the spherical portion of our tool has only two bones, both of which are in a verticle chain. This is not necessary however what is, is that we need a bone which sits in the center for the inflator to know where the center is to inflate when full.
-
-Its do-able to use a vrchat rigged dick without modification however for best results please follow the above steps. It can take a bit to get right but its worth it in the end.
 
 ## Setting up shape keys
 
