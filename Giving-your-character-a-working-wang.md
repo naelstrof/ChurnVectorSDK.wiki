@@ -139,9 +139,11 @@ Now click "Edit position and Orientation" and a control will appear in the view 
 
 There are settings for curvature and such in the scipt you can change if you want to experiment with them.
 
-### FINAL STEP
+### FINAL STEPS
 
 Now that your have that, go back to the root civilian script and set the "Vore Machine" to cockvore and choose the only option available in the circle icon.
+
+Also add a new entry into the Jiggle Rig Builder script for the balls. Set it to the BallsRoot transform and use the Balls settings for it. This is referenced by one of the other scripts so you MUST do this.
 
 Congrats, you should now be able to fill your balls and paint the walls in all CV maps!
 
