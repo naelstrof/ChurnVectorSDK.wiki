@@ -163,3 +163,7 @@ Next to the mesh renderer selection there is a dropdown which lets you choose wh
 **I get a NaN error citing the dick pivot**
 
 I've seen this happen because a models flacid state at 0 had all of the vertices in the exact same place, try and change your curves so that you start at 0.95 instead of 1 to offset this
+
+**I'm getting an error in the penetrator jiggle deform**
+
+This might happen if you have your shaft and ball as separate skinned meshes, you should join them into a single object in blender so that if you disable the element in the hierachy all of the genitals vanish rather than just part of them.
