@@ -7,7 +7,12 @@ Custom characters get added to the game by replacing existing characters, or by 
 This guide assumes you have run through the [new project guide](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-new-modding-project) and have a working example scene, this guide does not include adding the parts necessary to make a predator (player or NPC) character.
 You can find how to do that on its own in another guide but this guide will be a required step to reach that point.
 
-### A note about clothes
+### Important note regarding models
+CV automatically calculates a curve through your models body to make it work with the vore mechanics. 
+
+In order for this to happen your character **must** have a Hips, Chest, Neck and Head bone! If your model does not have at least one of each of these in blender you will need to add them or bones that are functionally similar to them so that the game has something to work out your characters body length.
+
+## A note about clothes
 
 Before we start I want to make note that all characters in churn vector have a layer of clothing which can be 'stripped' from them through a few means ingame, if your character has clothes that you want to be able to strip off you will need to export them from blender as **two** separate meshes within the same .fbx file. One with the clothes and one without them, both at the same point in the file so that they overlap eachother and both as a single object respectively.
 
