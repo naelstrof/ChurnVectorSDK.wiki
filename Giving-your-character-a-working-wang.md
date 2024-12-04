@@ -139,6 +139,10 @@ Now click "Edit position and Orientation" and a control will appear in the view 
 
 There are settings for curvature and such in the scipt you can change if you want to experiment with them.
 
+### FINAL STEP
+
+Now that your have that, go back to the root civilian script and set the "Vore Machine" to cockvore and choose the only option available in the circle icon.
+
 Congrats, you should now be able to fill your balls and paint the walls in all CV maps!
 
 ## FAQ
