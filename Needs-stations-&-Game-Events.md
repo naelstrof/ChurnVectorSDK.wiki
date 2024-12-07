@@ -41,4 +41,4 @@ This means that if you want to have things like a button that causes something t
 
 Similarly there is a huge list of other events that can be added into the OnUsedResponses list. You can spawn objects, show cutscenes, even pause the game if you want to! This is the real meat of making stuff happen in CV.
 
-
+If you want to learn how these things work, all of our assets in the SDK have their needs station script attached and accessible to you. This system is exactly how we made the game initially and even how the workshop map "The Farm" has custom animations for the Kobold breeding stations.
