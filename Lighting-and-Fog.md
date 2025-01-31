@@ -31,6 +31,8 @@ The results will not look great but you can confirm everything is working by usi
 The global volume is an element in the scene heirarchy which contains a "Volume" and a "Volume Setting Listener script"
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/db3d1dc0-73ec-445d-ac91-aa3c99fae95b)
 
+**Make sure this is on the default layer in the inspector or it will not work**
+
 The settings for this are a little much to individually address so the following images outline what this should look like for the purposes of it working but nothing is preventing you from customising this.
 
 > Note that you will need to click "new" in the volume profile and create a profile object to set these settings correctly and ensure that the Priority is 1 and not 0
