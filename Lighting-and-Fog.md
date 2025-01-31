@@ -2,7 +2,6 @@
 
 Churn vector uses HDRP and Baked Indirect lighting to light its scenes. Note that the following guide is fairly basic in comparison to just how much you can do with HDRP and guides on youtube and such from other Unity develops are entirely applicable here if you prefer those.
 
-
 The lighting setup we use generally includes:
 1. An overall scene lighting settings asset
 2. A global volume with a listener script (this is used for user settings like motion blur)
