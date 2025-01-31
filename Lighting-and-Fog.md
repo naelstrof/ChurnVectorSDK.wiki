@@ -109,6 +109,8 @@ Turn on the effects by hitting this button
 
 This happens when an objects material does not have a MaskMap to give it values for masking. If you do not have a maskmap for your materials the simplest sollution is to make a solid green texture and assign that as the MaskMap for the objects material.
 
+Just be aware - the Alpha channel on the mask map is the shinyness of the object so you will want to also set your transparency to how shiny you want something.
+
 ### Unity crashes while finishing a bake
 
 Theres a few reasons this can happen, you might be running out of RAM or memory. Check your editor log for more information.
