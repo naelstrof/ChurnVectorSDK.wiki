@@ -25,6 +25,13 @@ For the purposes of developing a new map you will likely want to lower these val
 
 The results will not look great but you can confirm everything is working by using low quality settings as there are a number of places that the shaders we use may fail to display properly (outlined in the FAQ)
 
+## Some setup
+
+Before we go and actually set up the lighting theres one crucial step I want to make mention of. Its mentioned in another document somewhere but just to be sure: Your materials MUST have a mask map set. By default the shader we have, defaults to grey which will cause all of your materials to bake really strangely and come out looking terrible.
+
+If you have texture sets that didn't come with a mask map you will need to create a solid green texture with transparency for them to show up properly.
+The transparency of this image is going to control how shiny things are so play around with the values to get it right and go slap it on everything.
+
 ## The global volume
 
 The global volume is an element in the scene heirarchy which contains a "Volume" and a "Volume Setting Listener script"
