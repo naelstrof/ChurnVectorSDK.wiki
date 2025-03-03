@@ -2,7 +2,7 @@
 
 Here you can learn how to create a new modding project, create modded characters, and create modded maps.
 
-The wiki is in pretty rough shape at the moment, consider contributing!
+This wiki is **very** wordy so if you find the default black and white uncomfortable, githubs themes can make it easier on you. I use "Dark Dimmed" to keep things less of a severe contrast difference!
 
 ## Getting started
 If you are new to modding ChurnVector then to get started head over to the [Creating a new project](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-new-modding-project) page to get stuck in.
