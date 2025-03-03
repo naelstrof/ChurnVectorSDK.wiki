@@ -39,7 +39,8 @@ Click on the Animation Type dropdown and select "Humanoid" then click Apply
 ![image](https://github.com/naelstrof/ChurnVectorSDK/assets/16024714/10872b2e-4b0c-425b-880d-ee86a4c98f75)
 
 Once applied, click on Configure to enter Avatar Configuration and make sure all of the bones that your model has are set up in the correct slots.
-If your avatar has a Jaw bone you will need to un-assign that bone or Unity will default it to being open.
+
+> If your avatar has a Jaw bone you will need to un-assign that bone or Unity will default it to being open.
 
 Once done, scroll down and under Pose select "Enforce T-pose"
 
@@ -197,5 +198,11 @@ If however your character is floating or under the floor while walking between n
 
 #### My characters jaw is open
 
-This happens if you exported your model with the jaw open rather than closed, the easiest solution to this is to go back into the avatar rig configuration, remove the jaw bone and then in the prefab, rotate it to be closed.
-The better fix would be to go back to your 3d editor of choice and set the mouth being closed as the default pose of the avatar but this can be complex to do if the model is already finished and has blend/shape keys so don't worry too much if you can't do that.
+This happens if either you forgot to deselect the jaw from the rig settings or you exported your model with the jaw open rather than closed.
+
+If its the jaw bone being selected, easy fix.
+If not, you can either go back to your 3d editor of choice and set the mouth being closed as the default pose of the avatar or apply the mouth closed shape key to the basis shape key so its base has it closed.
+
+OR the jank fix is that you can rotate the jaw in the unity prefab so that its closed.
+
+As a last resort you can use a shape key to have it closed and just set that to 1 in the mesh renderer of the prefab but this will interfere with mouth open shapes if you want them to use the games shapes that we drive for this.
