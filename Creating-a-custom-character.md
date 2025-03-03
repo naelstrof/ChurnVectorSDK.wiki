@@ -2,6 +2,8 @@ First you need to create a mod profile object by right clicking in your project 
 
 Custom characters get added to the game by replacing existing characters, or by being placed in a custom level.
 
+**If you run into problems check the FAQ section at the end as it covers some common issues we've seen during importing**
+
 ## Adding a new character
 
 This guide assumes you have run through the [new project guide](https://github.com/naelstrof/ChurnVectorSDK/wiki/Creating-a-new-modding-project) and have a working example scene, this guide does not include adding the parts necessary to make a predator (player or NPC) character.
