@@ -2,6 +2,7 @@ First you need to create a mod profile object by right clicking in your project 
 
 Custom characters get added to the game by replacing existing characters, or by being placed in a custom level.
 
+***
 **If you run into problems check the FAQ section at the end as it covers some common issues we've seen during importing**
 
 ## Adding a new character
