@@ -19,3 +19,12 @@ To make use of this, all you need to do is attach the script to the same element
 ![soundexample1](https://github.com/user-attachments/assets/046df2a1-6e91-4dc4-a449-2e767bb0449a)
 
 Just make sure that if you use the Logarithmic rolloff for your audio source, that the final value ends at 0 on the verticle axis or you may still encounter popping issues as the player moves out of range of the sound.
+
+## World Ambience
+
+This is as simple as an Audio source that does not have the above script attached, is enabled from the start, is set to the Ambience Ouput and has its spacial blend set to 2d.
+Thats it, thats the world audio setup we use. Just make sure the volume is very low, something like 0.15 so that it doesn't drown out anything else that happens to share the same priority as it.
+
+## Reverb zones
+
+This is best covered in full by a video on youtube or the official Unity documentation as this is a very large topic. If you want to you can simply never add these to your map however it makes things sound significantly better when different rooms echo differently to others.
