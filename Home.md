@@ -22,6 +22,7 @@ With that done, you can look into either adding a custom character (this is the 
 * [Localisation and Text](https://github.com/naelstrof/ChurnVectorSDK/wiki/Localisation)
 * [Objectives manager](https://github.com/naelstrof/ChurnVectorSDK/wiki/Setting-up-Objectives)
 * [Cutscenes](https://github.com/naelstrof/ChurnVectorSDK/wiki/Cutscenes)
+* [Audio](https://github.com/naelstrof/ChurnVectorSDK/wiki/Map-Audio)
 
 ### General concepts
 * [Addressables](https://github.com/naelstrof/ChurnVectorSDK/wiki/Addressables)
