@@ -11,7 +11,7 @@ This guide assumes you have run through the [new project guide](https://github.c
 You can find how to do that on its own in another guide but this guide will be a required step to reach that point.
 
 ### Important note regarding models
-CV automatically calculates a curve through your models body to make it work with the vore mechanics. 
+CV automatically calculates a curve through your models body to make it work with the vore mechanics and handles vision based on model size.
 
 In order for this to happen your character **must** have a Hips, Chest, Neck, Head and Eye bones! If your model does not have at least one of each of these in blender you will need to add them or bones that are functionally similar to them so that the game has something to work out your characters body length.
 
