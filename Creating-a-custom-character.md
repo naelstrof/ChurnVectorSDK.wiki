@@ -133,7 +133,7 @@ Now setting up the script values:
 8) Vore Machine - This is what enables the character to vore other NPC's in the world, again just leave this undefined for now.
 8) Taser output - This is used by the cops to zap you, leave this undefined for now.
 
-To configure the Decalable Collider
+### To configure the Decalable Collider
 1) Open the renderers list and click the + icon (click it twice if you have a clothed variant)
 2) Drag and drop the mesh from the Hierarchy onto the now empty slot in the list (this should be under the character model in the Hierarchy, drop down the list until you can see the Armature and your mesh will be on that same expanded layer)
 3) Do this again if you have a naked/clothed variant so that you have two elements in the Renderers list (or just one if you only have one version)
@@ -163,13 +163,19 @@ We will now fill out a bunch of values, don't worry if you don't know exactly wh
 
 The rest of the values here are for predator settings and being used as a 'use station' which are not covered in this Guide
 
+### Giving our model physics!
+
 Setting the Jiggle rig settings is purely for enabling physics on elements such as ears, tails or anything else you want to wobble and shake when the character moves.
+
 As an example, lets give our characters tail some physics:
 1) Drop down Jiggle Rigs and add a new entry
 2) Open the new entry and under Root Transform, select the tails root bone
 3) Under Jiggle settings for that entry select "DragonTail"
-4) Back on the component itself, under Level of Detail choose "JiggleRigSimpleLOD" - this controls how far away the physics renders for the player
-5) Make sure Interpolate is ticked
+4) Back on the component itself, if one isn't already added, add a "JiggleRigSimpleLOD" script (this controls how far away you see physics) and leave its settings at default
+
+This should result in something like this:
+
+<img width="509" height="464" alt="JiggleComponents" src="https://github.com/user-attachments/assets/5be03cca-31bc-468c-9388-e9dff4318be1" />
 
 With all of this done, delete the Gruff prefab we brought in earlier as you should no longer need to reference this (It will also break things if left in your prefab). Make sure you delete Gruff entirely and don't accidentally leave their root element in the Hierarchy.
 
