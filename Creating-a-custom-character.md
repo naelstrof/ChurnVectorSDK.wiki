@@ -177,7 +177,9 @@ This should result in something like this:
 
 <img width="509" height="464" alt="JiggleComponents" src="https://github.com/user-attachments/assets/5be03cca-31bc-468c-9388-e9dff4318be1" />
 
-With all of this done, delete the Gruff prefab we brought in earlier as you should no longer need to reference this (It will also break things if left in your prefab). Make sure you delete Gruff entirely and don't accidentally leave their root element in the Hierarchy.
+### Are we done yet?
+
+With all of the above completed, delete the Gruff prefab we brought in earlier as you should no longer need to reference this (**It will also break things if left in your prefab!**). Make sure you delete Gruff entirely and don't accidentally leave their root element in the Hierarchy.
 
 This should be everything you need to do so, to test everything worked, click on the character loader in the example scene (cardboard cutout looking object) that is not the player loader (just click them both until you find the one that isn't listing "player" in the inspector)
 Drag the prefab you have created into the loaders Civilian Prefab field and hit play, the game should load up and place you as the bunny in the world with your new character walking back and forth between some needs stations (which are currently too low and cause characters to be in the floor slightly).
