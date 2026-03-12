@@ -63,6 +63,7 @@ Click apply and then Done to return to the example scene.
 ## Configuring Materials
 
 Now that the avatar is imported as a humanoid we need to extract the materials to use the ones Churn Vector does
+
 Go back to the imported model and open the Materials tab, click on "Extract Materials" and place them in a new folder named "Materials"
 
 If you brought in the textures prior to this, the materials should automatically have picked them up, if not just drag and drop them from the textures file into the materials as you go.
