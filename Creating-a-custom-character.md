@@ -64,14 +64,19 @@ Click apply and then Done to return to the example scene.
 
 Now that the avatar is imported as a humanoid we need to extract the materials to use the ones Churn Vector does
 
-Go back to the imported model and open the Materials tab, click on "Extract Materials" and place them in a new folder named "Materials"
+Firstly, make a new folder in your assets named "Materials" so we have a place to keep them, then, go back to the imported model and open the Materials tab, click on "Extract Materials" and target the Materials folder you just created to place them there.
 
-If you brought in the textures prior to this, the materials should automatically have picked them up, if not just drag and drop them from the textures file into the materials as you go.
-For now we will only worry about the characters body textures and such, no naughty bits.
+Depending on your model, the extract textures option may be greyed out, in this instance simply create a new material by right clicking in the materials folder you created and selecting Create -> Material.
 
-Setting materials up is as follows:
+<img width="403" height="370" alt="materials" src="https://github.com/user-attachments/assets/3c2de117-404e-472d-8754-c15ca2281cb1" />
+
+With the materials created (one for each slot on the model) you can now bring your textures into the project. You can do this by either dragging them onto the materials folder or by opening that folder in your file explorer of choice and copy+pasting them.
+
+For now we will only worry about the characters body textures and such, no naughty bits as those use a different material that has some complex interactions (this is covered later in another document so finish the characters basic materials first)
+
+Setting up the basic character materials is as follows:
 1) Click on the material and in the Shader dropdown at the top of the inspector and find the shader named CockVoreSlurp
-2) Check that the BaseColorMap is defined, if not drag it in (Lock the inspector via the lock icon in the top right to prevent the inspector deselecting the material)
+2) Check that the BaseColorMap is defined, if not drag your texture to it (Pro tip, you can lock the inspector via the lock icon in the top right to prevent the inspector deselecting the material when you click on stuff in your assets window!)
 3) Do the same for the other maps you have that the material accepts (Remembering to unlock and re-lock the inspector as you go)
 4) Don't change any of the other settings, these are mostly controlled by the game and you can experiment with them later
 
