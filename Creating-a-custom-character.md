@@ -192,7 +192,8 @@ Drag the prefab you have created into the loaders Civilian Prefab field and hit 
 
 Congratulations, you have imported your character into the game with all of the necessary components for them to be turned into a fat load! (You can even play as them if you change the player loader to use the new characters prefab but you won't be able to vore anyone just yet)
 
-An important note here is that this will not add your character to any existing maps in the game as they are considered a new prefab rather than over-writing an old one.
+**An important note here is that this will not add your character to any existing maps in the game as they are considered a new prefab rather than over-writing an old one.**
+
 In order to do this please refer to the Mod Profile section of the new project document!
 
 ## Where do I go from here?
