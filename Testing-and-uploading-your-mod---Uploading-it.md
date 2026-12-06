@@ -27,7 +27,8 @@ This mod will automatically be placed in the games mod directory so all you need
 
 Once you are happy with your mod, make sure you have all of the data filled out for the mod and click upload! This will assign it a workshop ID and you can continue to make changes and upload to that same ID.
 
-**Due to some changes in how addressable's work theres an issue with doing multiple builds consecutively. 
-To work around this you can either use git to revert any changes that Unity makes to the AddressableAssetSettings.asset each time you upload OR you can restart unity.
+# Due to some changes in how addressable's work theres an issue with doing multiple builds consecutively!! 
 
-It sucks, we know but it is what it is**
+If you have errors when you try and do a second local build, work around this by either using git to revert any changes that Unity makes to the AddressableAssetSettings.asset file each time you build OR you can restart unity.
+
+It sucks, we know but it is what it is
