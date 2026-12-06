@@ -24,3 +24,10 @@ All in all your mod profile should look something like this
 
 To test this mod yourself, hit the Build Locally button. This will take some time and run through a lot of automatic processes but at the end of it all your will have a folder opened that contains your mod.
 This mod will automatically be placed in the games mod directory so all you need to do is launch the game normally to see the results.
+
+Once you are happy with your mod, make sure you have all of the data filled out for the mod and click upload! This will assign it a workshop ID and you can continue to make changes and upload to that same ID.
+
+**Due to some changes in how addressable's work theres an issue with doing multiple builds consecutively. 
+To work around this you can either use git to revert any changes that Unity makes to the AddressableAssetSettings.asset each time you upload OR you can restart unity.
+
+It sucks, we know but it is what it is**
